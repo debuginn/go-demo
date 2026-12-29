@@ -1,6 +1,6 @@
 module github.com/debuginn/go-demo/iris/01readform
 
-go 1.19
+go 1.22
 
 require github.com/kataras/iris v0.0.2
 
@@ -10,7 +10,7 @@ require (
 	github.com/CloudyKit/jet/v4 v4.1.0 // indirect
 	github.com/Joker/hpp v1.0.0 // indirect
 	github.com/Shopify/goreferrer v0.0.0-20181106222321-ec9c9a553398 // indirect
-	github.com/andybalholm/brotli v1.0.4 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/aymerick/douceur v0.2.0 // indirect
 	github.com/aymerick/raymond v2.0.3-0.20180322193309-b565731e1464+incompatible // indirect
 	github.com/eknkc/amber v0.0.0-20171010120322-cdade1c07385 // indirect
